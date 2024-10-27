@@ -11,22 +11,22 @@
 
 # OP/Console command
 
-- get [<1>] [<2>] [<3>] [<4>] || 给予 玩家 一个收纳袋
+- get [<1>] [<2>] [<3>] [<4>] || Give player a bundle
 
-   - <1> 填入基础格数类型: `Mini`(9格) `Tiny`(18格) `Medium`(27格) `Large`(36格) `Huge`(45格) `Massive`(54格 <无法升级>)
-   - <2> 填入 `true/false` | 类型为`Massive`时无法为true
-   - <3> 填入一个数值 必须 大于 基础个数, 且只能为9的倍数
-   - <4> 填入需要给予的玩家 留空则默认为玩家自身
+   - <1> Bundle type: `Mini`(9 sizes) `Tiny`(18 sizes) `Medium`(27 sizes) `Large`(36 sizes) `Huge`(45 sizes) `Massive`(54 sizes <Unupgradable>)
+   - <2> `true/false` | If type is `Massive` , cannot be true
+   - <3> Fill in a value that must be greater than the base number and can only be a multiple of 9
+   - <4> Player name
 
 
-- give [<1>] [<2>] [<3>] || 给予玩家 某ID的收纳袋/一定数值的点数
+- give [<1>] [<2>] [<3>] || Give player a bundle with ID or amount of coin
 
-   - <1> 给予类型: `bundle`(收纳袋) `coin`(升级点数)
-   - <2> 填入离线/在线玩家名称
-   - <3> 数值必须为数字 
+   - <1> Type: `bundle` `coin`
+   - <2> Player name
+   - <3> Integer value
 
-- check [收纳袋ID] || 查询相应ID的收纳袋内容 (✘Console)
+- check [收纳袋ID] || Query bundle contents with the corresponding ID (✘Console)
 
-- info [离线/在线玩家] || 查询玩家持有的收纳袋信息及细节 
+- info [离线/在线玩家] || Query the information and details of the bundle held by the player
 
-- reload || 重载插件
+- reload || Reload plugin
