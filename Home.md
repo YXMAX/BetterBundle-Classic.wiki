@@ -1,63 +1,59 @@
-# BetterBundle
-BetterBundle是一个以拓展玩家背包 提高玩家游玩体验 提升玩家在各方面的效率的多功能收纳袋插件，可用于随身拿取各种
-需要用到的物品以及武器
-插件使用了新的Lz4压缩算法 压缩以Base64存储的各种仓库数据 安全高效且减少了占用空间
+# BetterBundle Classic
 
 ---
 
-### 插件前置
-- Java8 及以上的Java环境
-- Vault [必选]
-- PlaceHolderAPI (可选)
+### Plugin dependencies
+- Vault [Required]
+- PlaceHolderAPI (Optional)
 
 ---
 
-### 主要功能
-- 收纳袋存储
+### Main function
 
-  - 仓库内容使用收纳袋头颅右击打开 同时支持了左手打开收纳袋
-  - 收纳袋仓库内容使用Base64编码加密 保证了内容安全性
-  - Base64编码加密后通过Lz4压缩算法进行压缩 极大地减少占用空间 以及 字节长度
-  - 当其他人打开同样收纳袋时 该收纳袋会显示被占用 保证了内容的绝对安全
-  - 收纳袋同时拥有自动整理功能 自动整理杂乱的物品
-  - 收纳袋使用NBT级别的CustomTag存储ID识别号码 极难进行混淆 (1.13+)
-  - 收纳袋对Lore的严格扫描 (1.12)
+- Bundle Storage
 
-- 收纳袋管理 [PREMIUM]
+  - The bundle can be opened by right head or left hand.
+  - The bundle content is encrypted using Base64 encoding
+  - Base64 encoding is encrypted and compressed using the Lz4 compression algorithm
+  - When others open the same bundle, it will display as occupied
+  - Bundle has sort inventory function (Shift + Right-click (Empty Slot))
+  - Using CustomTagContainer to storage ID (1.13+)
+  - Detect Lore (1.12)
 
-  - 每个收纳袋拥有各自的管理界面 可以管理天赋 以及 背包容量
-  - 可直观地观察收纳袋的状态 以及 各种信息
+- Bundle manage [PREMIUM]
 
-- 收纳袋升级
+  - Bundle has manage menu to manage skill and upgrade
+  - Can check the bundle skill status or level
 
-  - 可升级的收纳袋 可以进行内部容量的扩充 直至所定制的最大容量
-  - 升级的所需点数 有两种模式可选 保证了多样性
-  - 点数由指令进行给予 兼容各种菜单的后台操作
+- Bundle upgrade
 
-- 收纳袋天赋 [PREMIUM]
+  - The upgradable buundle can expand its internal capacity up to the customized maximum capacity
+  - There are two modes to choose from for the required upgrade points
 
-  - 每个收纳袋拥有不同的使用技能的许可
-  - 收纳袋共有 6 种技能: 钓鱼收纳 矿物收纳 农作物收纳 怪物掉落物收纳 死亡绑定 区块收纳
-  - 可自定义每个技能在不同权限组下的所需点数
-  - 天赋可通过配置文件设置启用/禁用
-  - 天赋的提示信息支持本地化的语言显示 收纳的物品的显示名称会与客户端语言保持一致
+- Bundle talent [PREMIUM]
 
-- 收纳袋蓝图 [PREMIUM]
+  - Each bundle has different usage skill access
+  - Bundle has 6 skills: Fishing storage, Mineral storage, Crops storage, MobDrops storage, Death keep, Chunk storage
+  - Customizable points required for each skill under different permission groups
+  - Talent can be enabled/disabled through configuration file settings
+  - The display names of stored items will be consistent with the client language
 
-  - 支持设置各种不同的蓝图 蓝图给予会同样以正常收纳袋存在
-  - 可预先放置各种物品在仓库中 蓝图给予后物品会跟随玩家所获得的收纳袋中
-  - 可设置随机技能的给予 且可设置随机技能是否无需购买
+- Bundle blueprint [PREMIUM]
 
-- 收纳袋查询 (OP)
+  - Support setting various blueprints, which will be stored in the same normal bundle
+  - Items can be pre placed in the inventory. The items will follow the bundle obtained by the player when blueprint given.
+  - Random skills can be given and whether they do not require purchase can be set
 
-  - 支持查看不同ID的收纳袋内容 并可作出改动
-  - 支持即使玩家离线 也可进行查询
+- Bundle check (OP)
 
-- 玩家信息查询 (OP)
+  - Support viewing the contents of bundle with different IDs and making changes
+  - Support offlinePlayers check
 
-  - 支持查看玩家/离线玩家 持有的收纳袋
-  - 支持查看收纳袋的各种状态和细节
+- Player query (OP)
 
-- MySQL支持
+  - Support viewing storage bags held by players/offline players
+  - Support viewing various statuses and details of storage bags
 
-  - 支持仓库数据以及玩家点数的跨服同步 
+- MySQL support
+
+  - Support cross server synchronization of warehouse data and player points
