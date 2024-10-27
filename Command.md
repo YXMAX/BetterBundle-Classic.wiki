@@ -25,8 +25,8 @@
    - <2> Player name
    - <3> Integer value
 
-- check [收纳袋ID] || Query bundle contents with the corresponding ID (✘Console)
+- check [ID] || Query bundle contents with the corresponding ID (✘Console)
 
-- info [离线/在线玩家] || Query the information and details of the bundle held by the player
+- info [Player name] || Query the information and details of the bundle held by the player
 
 - reload || Reload plugin
