@@ -2,25 +2,25 @@
 
 ---
 
-## 前缀设置
+## Prefix
 ```
 Prefix: '&f[&eBetterBundle&f] '
 ```
 
 ---
 
-## 语言设置
+## Language
   - 所填名称对应`locale`文件夹内的文件名
   - 默认拥有两种语言文件: `en-US`(英文) `zh-CN`(简体中文)
   - 欢迎各个对插件感兴趣的腐竹 制作其他语言的文件
   - 翻译好的语言文件放入`locale`文件夹内 并设置和`reload`即可
 ```
-Language: zh-CN
+Language: en-US
 ```
 
 ---
 
-## Debug模式
+## Debug mode
   - 若插件无任何BUG且非开发者 不建议开启该模式!
   - 该模式仅供开发者用于监测插件运行状态
 
@@ -30,7 +30,7 @@ Debug-mode: false
 
 ---
 
-## 收纳袋设置
+## Bundle settings
 ```
 Bundle:
   # 收纳袋头颅皮肤
@@ -51,7 +51,7 @@ Bundle:
 
 ---
 
-## GUI设置
+## GUI settings
   - 该项可设置打开GUI时的是否发送提示信息
   - 以及设置不同菜单的打开时的音效
 ```
@@ -66,7 +66,7 @@ GUI:
 
 ---
 
-## 升级菜单设置
+## Upgrade menu
   - 该项设置升级 成功/失败 时播放的音效
   - 可自由控制音效数值和音效开关
 ```
@@ -80,7 +80,7 @@ Upgrade_menu:
 
 ---
 
-## 设置升级时的点数变化模式
+## Upgrade mode
   - 本插件给予了两个选择: 静态(Static) 以及 递增(Normal)
   - 递增模式(Normal): 会以Value值为升级第1级的最小值 往后的每一等级向上递增1个点数
   - 静态模式(Static): 以Value值为固定数值 每一等级都需要固定数量的点数升级
@@ -95,7 +95,7 @@ Slot_upgrade:
 
 ---
 
-## MySQL设置
+## MySQL settings
   - MySQL禁用时 默认使用SQLite存储 (即插件配置文件夹内的Databases.db文件 可通过NaviCat等软件进行数据库管理)
   - allowPublicKeyRetrieval 仅用于一些高版本Paper端时控制台报错未开启公共钥匙(publickey) 若有报错则开启
 ```
