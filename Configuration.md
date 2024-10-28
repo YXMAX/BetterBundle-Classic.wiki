@@ -62,9 +62,7 @@ GUI:
 ```
 Upgrade_menu:
   Sound_enabled: true
-  # 升级成功时的音效
   Success_value: ENTITY_PLAYER_LEVELUP:1:1.1
-  # 未成功升级的音效
   Failed_value: ENTITY_SHULKER_HURT_CLOSED:1:0.9
 ```
 
