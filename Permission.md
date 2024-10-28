@@ -10,7 +10,7 @@
 ---
 
 
-# OP权限
+# OP permission
 
 ```
   - betterbundle.command.info        || Use command: /bbundle info
